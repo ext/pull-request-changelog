@@ -90,7 +90,7 @@
     "@tsconfig/recommended": "1.0.14",
     "@tsconfig/strictest": "2.0.9",
     "@types/conventional-changelog": "6.0.1",
-    "@types/conventional-changelog-core": "8.0.1",
+    "@types/conventional-changelog-core": "8.0.2",
     "@types/node": "22.20.7",
     "@types/stream-buffers": "3.0.8",
     "@typescript/native": "npm:typescript@7.0.2",
