@@ -1,5 +1,15 @@
 # pull-request-changelog changelog
 
+## 1.7.6 (2026-12-07)
+
+### Bug Fixes
+
+- **deps:** update dependency @conventional-changelog/git-client to v3.2.0 ([45df35a](https://github.com/ext/pull-request-changelog/commit/45df35adfa6f80761175ac91f496d40588827c2b))
+- **deps:** update dependency conventional-changelog-writer to v9.3.0 ([2bebbe0](https://github.com/ext/pull-request-changelog/commit/2bebbe06b5f54c556c2c6736faebf67fb4415c7f))
+- **deps:** update dependency conventional-commits-parser to v7.1.3 ([6e62c2e](https://github.com/ext/pull-request-changelog/commit/6e62c2ef9fddea5cfa6e47cd93214881ff4c8ad9))
+- **deps:** update dependency conventional-commits-parser to v7.1.4 ([9bd1f21](https://github.com/ext/pull-request-changelog/commit/9bd1f21828b4e2278e19bfcf052a40f0229ee3a3))
+- **deps:** update dependency handlebars to v4.7.10 [security] ([f40b672](https://github.com/ext/pull-request-changelog/commit/f40b67273b3be4c7d9dea0c06b53bb5c426e4ee0))
+
 ## 1.7.5 (2026-08-14)
 
 ## 1.7.4 (2026-08-07)
