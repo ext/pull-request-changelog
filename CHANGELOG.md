@@ -1,5 +1,11 @@
 # pull-request-changelog changelog
 
+## 1.7.7 (2026-12-10)
+
+### Bug Fixes
+
+- **deps:** update dependency conventional-commits-parser to v7.1.5 ([c934c28](https://github.com/ext/pull-request-changelog/commit/c934c2877ef6314d452915a8a4b3b944c2a2b747))
+
 ## 1.7.6 (2026-12-07)
 
 ### Bug Fixes
