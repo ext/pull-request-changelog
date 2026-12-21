@@ -92,7 +92,7 @@
     "@types/conventional-changelog-core": "8.0.2",
     "@types/node": "22.20.8",
     "@types/stream-buffers": "3.0.8",
-    "@typescript/native": "npm:typescript@7.0.2",
+    "@typescript/native": "npm:typescript@7.1.2",
     "dedent": "1.7.2",
     "esbuild": "0.28.2",
     "is-ci": "4.1.0",
