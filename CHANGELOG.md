@@ -1,5 +1,11 @@
 # pull-request-changelog changelog
 
+## 1.7.9 (2026-12-21)
+
+### Bug Fixes
+
+- **deps:** update dependency @conventional-changelog/git-client to v3.2.1 ([78fd494](https://github.com/ext/pull-request-changelog/commit/78fd494e65307c386d78efd81050226e04d98f15))
+
 ## 1.7.8 (2026-12-21)
 
 ### Bug Fixes
